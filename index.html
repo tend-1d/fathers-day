@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A heartfelt Father's Day tribute website made with love and gratitude." />
+  <title>Happy Father's Day, Dad ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-heart">❤️</div>
+    <p>Preparing memories...</p>
+  </div>
+
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+  <div class="particles" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#home" class="brand">Dad<span>Tribute</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="#memories">Memories</a>
+      <a href="#appreciation">Appreciation</a>
+      <a href="#quote">Quotes</a>
+      <a href="#message">Message</a>
+      <a href="#tribute-video">Video</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/family-hero-1.jpeg">
+        <source src="assets/hero-background.mp4" type="video/mp4" />
+      </video>
+      <div class="video-fallback" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="light-ray ray-one"></div>
+      <div class="light-ray ray-two"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">A celebration of love, sacrifice and legacy</p>
+        <h1>Happy Father&apos;s Day, Dad <span>❤️</span></h1>
+        <p class="subheading">Your love, strength, wisdom, and sacrifices have shaped my life in ways words can never fully express.</p>
+        <a href="#memories" class="cta-button">Explore Our Memories</a>
+      </div>
+
+      <div class="hero-gallery" aria-label="Family photo gallery">
+        <figure class="photo-card photo-card-one reveal delay-1">
+          <img src="assets/family-hero-1.jpeg" alt="Father and son standing together outdoors" />
+        </figure>
+        <figure class="photo-card photo-card-two reveal delay-2">
+          <img src="assets/family-hero-2.jpeg" alt="Father with friends and family outdoors" />
+        </figure>
+      </div>
+
+      <a class="scroll-cue" href="#memories" aria-label="Scroll to memories">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section intro-story">
+      <div class="section-inner narrow reveal">
+        <p class="section-kicker">For the man who made home feel safe</p>
+        <h2>A digital tribute for a father whose impact is beyond measure.</h2>
+        <p>Every smile, every correction, every sacrifice, and every quiet moment of support became part of the foundation on which my life stands. This page is a small but sincere celebration of your presence, your courage, and your fatherly love.</p>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="memories">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Memory Timeline</p>
+        <h2>Moments that shaped my heart</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-card reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-label">Childhood Memories</p>
+          <h3>The first lessons of love</h3>
+          <p>From the earliest days, your presence taught me that family is built through patience, protection, discipline, and consistent love.</p>
+        </article>
+        <article class="timeline-card reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-label">Family Moments</p>
+          <h3>Shared laughter and togetherness</h3>
+          <p>Our family moments remain priceless reminders that the greatest memories are often created in simple, honest, joyful times.</p>
+        </article>
+        <article class="timeline-card reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-label">Life Lessons</p>
+          <h3>Wisdom that became a compass</h3>
+          <p>You taught me to remain strong, humble, respectful, and hopeful even when life demanded more than I thought I could give.</p>
+        </article>
+        <article class="timeline-card reveal">
+          <span class="timeline-dot"></span>
+          <p class="timeline-label">Achievements</p>
+          <h3>Celebrating milestones together</h3>
+          <p>Every achievement became more meaningful because it carried the weight of your support, encouragement, and belief in me.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section appreciation" id="appreciation">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Appreciation</p>
+        <h2>Thank you for the gifts that cannot be bought</h2>
+      </div>
+      <div class="appreciation-grid">
+        <article class="glass-card reveal">
+          <div class="card-icon">🛡️</div>
+          <h3>Strength</h3>
+          <p>Thank you for teaching me courage when life became difficult.</p>
+        </article>
+        <article class="glass-card reveal delay-1">
+          <div class="card-icon">🧭</div>
+          <h3>Guidance</h3>
+          <p>Your wisdom has always been my compass.</p>
+        </article>
+        <article class="glass-card reveal delay-2">
+          <div class="card-icon">🤲</div>
+          <h3>Sacrifice</h3>
+          <p>Every sacrifice you made became a blessing in my life.</p>
+        </article>
+        <article class="glass-card reveal delay-3">
+          <div class="card-icon">❤️</div>
+          <h3>Love</h3>
+          <p>Your unconditional love has been my greatest gift.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section" id="quote">
+      <div class="quote-overlay"></div>
+      <div class="quote-content reveal">
+        <p class="section-kicker">Words for a father&apos;s heart</p>
+        <blockquote>“A father is someone you look up to no matter how tall you grow.”</blockquote>
+        <p class="rotating-quote" id="rotatingQuote">A father&apos;s love is a quiet strength that echoes for a lifetime.</p>
+      </div>
+    </section>
+
+    <section class="section message-section" id="message">
+      <div class="message-card reveal">
+        <div class="message-glow"></div>
+        <p class="section-kicker">A personal message</p>
+        <h2>Dear Dad,</h2>
+        <p>Thank you for every lesson, every sacrifice, every moment of support, and every act of love. You have been my protector, my mentor, and my greatest inspiration.</p>
+        <p>Your strength taught me resilience. Your kindness taught me compassion. Your wisdom taught me how to navigate life.</p>
+        <p>May you always know how deeply you are loved and appreciated. Today and every day, I celebrate the incredible father you are.</p>
+        <strong>Happy Father&apos;s Day ❤️</strong>
+      </div>
+    </section>
+
+    <section class="section tribute-video" id="tribute-video">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Video Tribute</p>
+        <h2>A Special Message For You, Dad ❤️</h2>
+      </div>
+      <div class="video-frame reveal">
+        <video controls playsinline poster="assets/family-hero-1.jpeg">
+          <source src="assets/fathers.mp4" type="video/mp4" />
+          Your browser does not support the video tag. Add your personal thank-you video to assets/personal-thank-you-video.mp4.
+        </video>
+      </div>
+      <p class="video-message reveal">No gift can truly measure my gratitude, but I hope this message reminds you how much you mean to me. Thank you for being the best father anyone could ask for.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with endless love and gratitude <span class="heartbeat">❤️</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
